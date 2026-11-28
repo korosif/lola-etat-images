@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 216,
-  "updatedAt": "2026-11-28T20:19:30.020Z",
+  "version": 217,
+  "updatedAt": "2026-11-28T20:19:32.266Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -1260,7 +1260,7 @@
       "commentaire": "Kika regarde tendrement Lola, qui a les yeux levés au ciel, fixant la lune avec admiration",
       "stages": {
         "recherche": true,
-        "personnages": false,
+        "personnages": true,
         "decors": false,
         "corps": false,
         "integration": false,
