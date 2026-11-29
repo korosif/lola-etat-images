@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 223,
-  "updatedAt": "2026-11-29T08:25:20.441Z",
+  "version": 224,
+  "updatedAt": "2026-11-29T11:08:01.980Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -1320,7 +1320,7 @@
       "commentaire": "INTENTION HORS TEXTE : micro-illustration autour du rappel à Nabil : le crocodile envoie un bisou de la main, sans montrer clairement à qui il est destiné. Cette parenthèse désamorce son ancien registre menaçant avant sa future relation amicale avec Lola.",
       "stages": {
         "recherche": true,
-        "personnages": false,
+        "personnages": true,
         "decors": false,
         "corps": false,
         "integration": false,
