@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 227,
-  "updatedAt": "2026-11-29T11:08:07.433Z",
+  "version": 228,
+  "updatedAt": "2026-11-29T11:08:09.296Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -1409,7 +1409,7 @@
       "placement": "",
       "commentaire": "ça sera l'exception à la règle des fins de chapitre: ici je pense qu'il faut montrer un colibri! Ce mot n'est pas assez connu pour pouvoir se passer d'un vrai pont sémantique. Donc on doit le montrer (et acrobate pourrait aussi en bénéficier aussi, mais c'est moins grave, et plus difficile à faire correctement). Par contre, pour ne pas nuire à l'illusion, il sera important d'illustrer que l'oiseau lui même, sans aucun décors ni repère visuel. Et on profite aussi du fait qu'il est en mouvement: il ne vole sur la lune qu'à certains instants T, T+X, T+Y, etc. donc contrairement aux autres illusions qui sont bien plus statiques, c'est moins génant s'il apparait une 1ère fois sans lune derrière lui (en fait sans rien du tout, mais au niveau ressenti ça donne une double sécurité)",
       "stages": {
-        "recherche": false,
+        "recherche": true,
         "personnages": true,
         "decors": true,
         "corps": false,
