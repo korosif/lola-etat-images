@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 220,
-  "updatedAt": "2026-11-28T21:55:41.406Z",
+  "version": 221,
+  "updatedAt": "2026-11-29T08:25:16.688Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -1349,7 +1349,7 @@
       "placement": "Probablement sur le côté du texte (à tester).",
       "commentaire": "Probablement sur le côté du texte: éventuellement sur une texture tronc d'arbre, une sorte de gravure discrète avec une petite tête de koala, le signe + et un croissant de lune. éventuellement un très léger cœur, soit autour, soit après un =, mais plus un cœur \"entre copines\" qu'un cœur vraiment romantique",
       "stages": {
-        "recherche": false,
+        "recherche": true,
         "personnages": false,
         "decors": false,
         "corps": false,
