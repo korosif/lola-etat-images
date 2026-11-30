@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 234,
-  "updatedAt": "2026-11-30T05:39:05.011Z",
+  "version": 235,
+  "updatedAt": "2026-11-30T05:57:34.804Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -2070,7 +2070,7 @@
       "commentaire": "pleine double page, dans l'imaginaire de Lola, 5 photos souvenirs avec la légende \"L'ami. La lune.\" et une dédicace en dessous de L'ami, en script stylisé. Les lunes sont différentes sur chaque photo. Il n'y a pas de texte supplémentaire sur la double page, puisque tout est inclus dans le bas des photos\n\nINTENTION HORS TEXTE : Lola imagine cinq nuits futures, une avec chacun de ses amis.",
       "stages": {
         "recherche": true,
-        "personnages": false,
+        "personnages": true,
         "decors": false,
         "corps": false,
         "integration": false,
