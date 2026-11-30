@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 230,
-  "updatedAt": "2026-11-29T12:09:03.474Z",
+  "version": 231,
+  "updatedAt": "2026-11-30T05:38:58.968Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -2040,7 +2040,7 @@
       "commentaire": "la lune est en haut à droite de la double page, avec un ciel de nuit en fondu autour d'elle",
       "stages": {
         "recherche": true,
-        "personnages": false,
+        "personnages": true,
         "decors": false,
         "corps": false,
         "integration": false,
