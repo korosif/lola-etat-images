@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 239,
-  "updatedAt": "2026-12-02T10:00:45.014Z",
+  "version": 240,
+  "updatedAt": "2026-12-02T10:00:46.952Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -2190,7 +2190,7 @@
       "commentaire": "Le texte est incrusté dans l'illustration double page",
       "stages": {
         "recherche": true,
-        "personnages": false,
+        "personnages": true,
         "decors": false,
         "corps": false,
         "integration": false,
