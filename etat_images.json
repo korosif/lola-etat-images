@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 237,
-  "updatedAt": "2026-12-02T10:00:40.654Z",
+  "version": 238,
+  "updatedAt": "2026-12-02T10:00:42.914Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -2159,7 +2159,7 @@
       "placement": "Texte dans la moitié supérieure ; illustration dans la moitié inférieure, prolongée sur la page de droite.",
       "commentaire": "La moitié supérieure de la double page est réservé au texte. L'illustration utilise toute la moitié inférieure de la double page pour se prolonger sur la page de droite",
       "stages": {
-        "recherche": false,
+        "recherche": true,
         "personnages": false,
         "decors": false,
         "corps": false,
