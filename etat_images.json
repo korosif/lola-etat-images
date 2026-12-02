@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 242,
-  "updatedAt": "2026-12-02T10:00:50.990Z",
+  "version": 243,
+  "updatedAt": "2026-12-02T10:00:53.177Z",
   "provenance": {
     "initialisePar": "C50_061",
     "source": "Une_lapine_sur_la_lune_storyboard_integral_V1_1_C45_063.html",
@@ -2131,7 +2131,7 @@
       "stages": {
         "recherche": true,
         "personnages": false,
-        "decors": false,
+        "decors": true,
         "corps": false,
         "integration": false,
         "valide": false
