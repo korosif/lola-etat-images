@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Une lapine sur la lune — Les gazous de Fifi</title><style>body{margin:0;background:#f7f7f2;color:#243c45;font:16px/1.6 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh}main{max-width:560px;padding:32px;text-align:center}h1{font:32px Georgia,serif}button{padding:10px 18px;border:1px solid #b9cecc;border-radius:8px;background:#fff;color:#175462;cursor:pointer}</style></head>
+<body><main><h1>Les gazous de Fifi</h1><p>Une lapine sur la lune · Pages 40 à 47</p><p id="status" role="status">Chargement des illustrations et du piano…</p><button id="retry" hidden>Réessayer</button><noscript>Ce lecteur nécessite JavaScript.</noscript></main>
+<script>
+(async function load(){
+ const status=document.getElementById("status");
+ try{
+ const paths=["fifi-assets-c64-059/part-00.txt","fifi-assets-c64-059/part-01.txt","fifi-assets-c64-059/part-02.txt","fifi-assets-c64-059/part-03.txt","fifi-assets-c64-059/part-04.txt","fifi-assets-c64-059/part-05.txt","fifi-assets-c64-059/part-06.txt","fifi-assets-c64-059/part-07.txt","fifi-assets-c64-059/part-08.txt","fifi-assets-c64-059/part-09.txt","fifi-assets-c64-059/part-10.txt","fifi-assets-c64-059/part-11.txt","fifi-assets-c64-059/part-12.txt","fifi-assets-c64-059/part-13.txt","fifi-assets-c64-059/part-14.txt","fifi-assets-c64-059/part-15.txt","fifi-assets-c64-059/part-16.txt"];
+ let done=0;
+ const parts=await Promise.all(paths.map(async path=>{
+   const r=await fetch(path);
+   if(!r.ok)throw new Error("Fichier indisponible : "+path);
+   const p=(await r.text()).trim();
+   status.textContent="Chargement des illustrations et du piano… "+(++done)+"/"+paths.length;
+   return p;
+ }));
+ const encoded=parts.join("");
+ if(encoded.length!==7722236)throw new Error("Taille du lecteur incorrecte.");
+ const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));
+ if(bytes.length!==5791676)throw new Error("Lecteur incomplet.");
+ if(globalThis.crypto?.subtle){
+ const digest=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),n=>n.toString(16).padStart(2,"0")).join("");
+ if(digest!=="7d22c412b5767ee6793c236218018f9550491e564ec7b031276da264b34d8995")throw new Error("Contrôle d’intégrité échoué.");
+ }
+ const html=new TextDecoder("utf-8",{fatal:true}).decode(bytes);
+ document.open();document.write(html);document.close();
+ }catch(e){status.textContent="Le lecteur n’a pas pu être chargé. "+e.message;const b=document.getElementById("retry");b.hidden=false;b.onclick=()=>location.reload();}
+})();
+</script></body></html>
